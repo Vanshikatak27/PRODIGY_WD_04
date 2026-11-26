@@ -1,9 +1,9 @@
-// ✅ Console message on page load
+
 window.onload = () => {
   console.log("Portfolio loaded successfully! 🚀");
 };
 
-// ✅ Scroll animation effect
+
 const sections = document.querySelectorAll("section");
 
 window.addEventListener("scroll", () => {
